@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tsx --env-file=.env src/basic_chat/index.ts"
+    "dev": "tsx --env-file=.env src/tools/index.ts"
   },
   "keywords": [],
   "author": "",
