@@ -1,0 +1,26 @@
+{
+  "name": "embeddings",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx --env-file=.env src/data.ts",
+    "similarity": "tsx src/similarity.ts",
+    "analyze": "tsx src/analyze.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "openai": "^7.65.0",
+    "tiktoken": "^1.0.22"
+  }
+}
